@@ -1,0 +1,56 @@
+{
+  "mode": "synthetic_cpu",
+  "src_layers": 8,
+  "tgt_layers": 6,
+  "top_k": 3,
+  "lam": 0.01,
+  "train_tokens": 512,
+  "eval_tokens": 256,
+  "fit_ms": 224.98,
+  "transform_ms": 35.78,
+  "k_r2": 0.9953,
+  "v_r2": 0.9953,
+  "k_nmse": 0.0039,
+  "v_nmse": 0.0039,
+  "mean_attn_output_cosine": 0.9974,
+  "per_layer_attn_cosine": [
+    0.9974,
+    0.9976,
+    0.997,
+    0.9973,
+    0.9974,
+    0.9974
+  ],
+  "selected_sources": [
+    [
+      0,
+      1,
+      6
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      3,
+      4,
+      2
+    ],
+    [
+      5,
+      3,
+      4
+    ],
+    [
+      7,
+      5,
+      6
+    ],
+    [
+      7,
+      6,
+      4
+    ]
+  ]
+}
